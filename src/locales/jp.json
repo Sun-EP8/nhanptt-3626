@@ -1,0 +1,166 @@
+{
+  "welcome": "AmeeCineへようこそ",
+  "search_placeholder": "映画を検索...",
+  "edit": "編集",
+  "delete": "削除",
+  "save": "保存",
+  "cancel": "キャンセル",
+  "no_data": "データがありません",
+  "home": {
+    "title": "ホーム",
+    "hero": {
+      "title": "ようこそ",
+      "subtitle": "数多くの映画や番組を発見しましょう",
+      "cta": "今すぐ探す"
+    },
+    "trending": {
+      "title": "トレンド",
+      "loading": "読み込み中...",
+      "empty": "映画がありません"
+    },
+    "trending_people": "人気の人物",
+    "upcoming": "公開予定の映画"
+  },
+  "watchlist": "ウォッチリスト",
+  "language": "言語",
+  "navbar": {
+    "home": "ホーム",
+    "tvshows": "テレビ番組",
+    "movies": "映画",
+    "new": "新着＆人気",
+    "mylist": "マイリスト",
+    "search": "検索",
+    "login": "ログイン",
+    "signup": "登録",
+    "people": "俳優"
+  },
+  "dropdown": {
+    "signedin": "ログイン中のアカウント:",
+    "settings": "設定",
+    "help": "ヘルプとフィードバック",
+    "logout": "ログアウト"
+  },
+  "auth": {
+    "login": {
+      "title": "おかえりなさい",
+      "subtitle": "サインインして続ける",
+      "password_tab": "パスワード",
+      "email_label": "メールアドレス",
+      "email_placeholder": "name@example.com",
+      "password_label": "パスワード",
+      "password_placeholder": "パスワードを入力",
+      "login_button": "サインイン",
+      "magic_link_button": "マジックリンクを送信",
+      "or": "または",
+      "continue_with_google": "Googleで続ける",
+      "magic_link_sent_title": "リンクを送信しました",
+      "magic_link_sent_description": "ログイン用のリンクをメールで確認してください",
+      "no_account": "アカウントをお持ちでないですか？",
+      "register_link": "今すぐ登録",
+      "require": "ログインが必要です",
+      "require_description": "この映画をウォッチリストに追加するにはログインする必要があります",
+      "error_toast": "ログインを失敗しました!"
+    },
+    "signup": {
+      "title": "アカウント作成",
+      "subtitle": "今日から始めましょう",
+      "name_label": "表示名",
+      "name_placeholder": "あなたの名前",
+      "email_label": "メールアドレス",
+      "email_placeholder": "name@example.com",
+      "password_label": "パスワード",
+      "password_placeholder": "6文字以上",
+      "confirm_password_label": "パスワード（確認）",
+      "confirm_password_placeholder": "パスワードを再入力",
+      "submit_button": "登録する",
+      "or": "または",
+      "continue_with_google": "Googleで登録",
+      "already_have_account": "すでにアカウントをお持ちですか？",
+      "login_link": "ログイン",
+      "success_title": "登録が完了しました！",
+      "error_title": "登録エラー",
+      "check_email_title": "メールを確認してください",
+      "check_email_desc": "確認リンクを送信しました：",
+      "back_to_login": "ログイン画面へ戻る"
+    },
+    "validation": {
+      "name_required": "表示名を入力してください",
+      "email_invalid": "無効なメールアドレスです",
+      "password_short": "パスワードは6文字以上で入力してください",
+      "password_mismatch": "パスワードが一致しません"
+    }
+  },
+  "profile": {
+    "title": "マイプロフィール",
+    "update_success": "プロフィールを更新しました！",
+    "full_name": "氏名",
+    "email": "メールアドレス（変更不可）",
+    "save_changes": "変更を保存",
+    "logout": "ログアウト",
+    "upload_avatar": "アバターを変更",
+    "last_sign_in_at": "最終ログイン:",
+    "details": "プロフィールの詳細"
+  },
+  "filter": {
+    "title": "絞り込み",
+    "sort_title": "並び替え",
+    "sort_by": "結果の並び替え:",
+    "genres": "ジャンル",
+    "date": "放送日",
+    "from": "開始",
+    "to": "終了",
+    "apply": "検索",
+    "release_date": "公開日",
+    "adult_content": "アダルトコンテンツ",
+    "show_adult": "センシティブなコンテンツを表示する",
+    "user_score": "ユーザースコア"
+  },
+  "sort_options": {
+    "popularity_desc": "人気順 (デフォルト)",
+    "popularity_asc": "人気が低い順",
+    "rating_desc": "評価順 (高〜低)",
+    "rating_asc": "評価順 (低〜高)",
+    "release_date_desc": "公開日順 (新しい順)",
+    "release_date_asc": "公開日順 (古い順)",
+    "title_az": "タイトル (A〜Z)",
+    "title_za": "タイトル (Z〜A)"
+  },
+  "comments": {
+    "title": "コメント",
+    "suggest_comment": "コメントを追加...",
+    "login_to_comment": "ログインしてコメントを追加する",
+    "post": "投稿",
+    "no_comments": "まだコメントがありません。最初のコメントを共有しましょう！"
+  },
+  "movies": {
+    "play_now": "今すぐ再生",
+    "trailer": "予告編を見る",
+    "similar_list": "似ている映画",
+    "reviews": "レビュー",
+    "explore_title": "映画を探す",
+    "tv_explore_title": "番組を探す",
+    "error_load": "データの読み込み中にエラーが発生しました。",
+    "loading_more": "さらに映画を読み込んでいます...",
+    "scroll_for_more": "スクロールしてさらに表示",
+    "no_more": "リストの最後に到達しました",
+    "genres": "ジャンル",
+    "content": "説明",
+    "movie": "映画",
+    "no_trailer": "この作品の予告編はありません。",
+    "watchlist": {
+      "added": "追加済み",
+      "add": "ウォッチリストに追加",
+      "subtitle": "お気に入りの映画コレクション",
+      "explore_now": "今すぐ映画を探す",
+      "end_of_list": "リストの最後に到達しました。",
+      "scroll_more": "スクロールしてさらに表示..."
+    },
+    "overview": "あらすじ",
+    "actors": "出演者",
+    "results_for": "「{{query}}」の検索結果"
+  },
+  "actions": {
+    "show_more": "もっと見る",
+    "show_less": "一部を表示"
+  }
+}

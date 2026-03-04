@@ -1,0 +1,166 @@
+{
+  "welcome": "Chào mừng đến AmeeCine",
+  "search_placeholder": "Tìm kiếm phim...",
+  "edit": "Chỉnh sửa",
+  "delete": "Xóa",
+  "save": "Lưu",
+  "cancel": "Hủy",
+  "no_data": "Không có dữ liệu",
+  "home": {
+    "title": "Trang chủ",
+    "hero": {
+      "title": "Chào mừng",
+      "subtitle": "Khám phá hàng ngàn bộ phim và chương trình truyền hình",
+      "cta": "Khám phá ngay"
+    },
+    "trending": {
+      "title": "Thịnh hành ngay bây giờ",
+      "loading": "Đang tải...",
+      "empty": "Không có phim nào"
+    },
+    "trending_people": "Người nổi tiếng",
+    "upcoming": "Phim sắp ra mắt"
+  },
+  "watchlist": "Danh sách yêu thích",
+  "language": "Ngôn ngữ",
+  "navbar": {
+    "home": "Trang chủ",
+    "tvshows": "Phim Truyền Hình",
+    "movies": "Phim Lẻ",
+    "new": "Mới",
+    "mylist": "Danh Sách Của Tôi",
+    "search": "Tìm kiếm...",
+    "login": "Đăng nhập",
+    "signup": "Đăng ký",
+    "people": "Diễn viên"
+  },
+  "dropdown": {
+    "signedin": "Đã đăng nhập",
+    "settings": "Cài đặt",
+    "help": "Trợ giúp & Phản hồi",
+    "logout": "Đăng xuất"
+  },
+  "auth": {
+    "login": {
+      "title": "Chào mừng trở lại",
+      "subtitle": "Đăng nhập để tiếp tục",
+      "password_tab": "Mật khẩu",
+      "email_label": "Email",
+      "email_placeholder": "nhap-email@vidu.com",
+      "password_label": "Mật khẩu",
+      "password_placeholder": "Nhập mật khẩu",
+      "login_button": "Đăng nhập",
+      "magic_link_button": "Gửi Magic Link",
+      "or": "HOẶC",
+      "continue_with_google": "Tiếp tục với Google",
+      "magic_link_sent_title": "Đã gửi Link",
+      "magic_link_sent_description": "Vui lòng kiểm tra email của bạn",
+      "no_account": "Bạn chưa có tài khoản?",
+      "register_link": "Đăng ký ngay"
+    },
+    "signup": {
+      "title": "Tạo tài khoản",
+      "subtitle": "Bắt đầu hành trình của bạn ngay hôm nay",
+      "name_label": "Tên hiển thị",
+      "name_placeholder": "Tên của bạn",
+      "email_label": "Email",
+      "email_placeholder": "nhap-email@vidu.com",
+      "password_label": "Mật khẩu",
+      "password_placeholder": "Tối thiểu 6 ký tự",
+      "confirm_password_label": "Nhập lại mật khẩu",
+      "confirm_password_placeholder": "Nhập lại mật khẩu",
+      "submit_button": "Đăng ký",
+      "or": "HOẶC",
+      "continue_with_google": "Đăng ký với Google",
+      "already_have_account": "Đã có tài khoản?",
+      "login_link": "Đăng nhập ngay",
+      "success_title": "Đăng ký thành công!",
+      "error_title": "Lỗi đăng ký",
+      "check_email_title": "Kiểm tra email",
+      "check_email_desc": "Chúng tôi đã gửi link xác thực đến",
+      "back_to_login": "Quay lại trang Đăng nhập",
+      "require": "Yêu cầu đăng nhập",
+      "require_description": "Bạn cần đăng nhập để thêm phim này vào danh sách yêu thích",
+      "error_toast": "Đăng nhập thất bại! Vui lòng thử lại."
+    },
+    "validation": {
+      "name_required": "Vui lòng nhập tên hiển thị",
+      "email_invalid": "Email không hợp lệ",
+      "password_short": "Mật khẩu phải có ít nhất 6 ký tự",
+      "password_mismatch": "Mật khẩu nhập lại không khớp"
+    }
+  },
+  "profile": {
+    "title": "Hồ sơ cá nhân",
+    "update_success": "Cập nhật hồ sơ thành công!",
+    "full_name": "Họ và tên",
+    "email": "Email (Không thể thay đổi)",
+    "save_changes": "Lưu thay đổi",
+    "logout": "Đăng xuất",
+    "upload_avatar": "Đổi ảnh",
+    "last_sign_in_at": "Đăng nhập lần cuối lúc",
+    "details": "Chi tiết hồ sơ"
+  },
+  "filter": {
+    "title": "Bộ lọc",
+    "sort_title": "Sắp xếp",
+    "sort_by": "Sắp xếp kết quả theo",
+    "genres": "Thể loại",
+    "date": "Ngày phát sóng",
+    "from": "Từ",
+    "to": "Đến",
+    "apply": "Tìm kiếm",
+    "release_date": "Ngày sản xuất",
+    "adult_content": "Nội dung người lớn",
+    "show_adult": "Hiển thị nội dung nhạy cảm",
+    "user_score": "Điểm đánh giá"
+  },
+  "sort_options": {
+    "popularity_desc": "Phổ biến nhất (Mặc định)",
+    "popularity_asc": "Ít phổ biến nhất",
+    "rating_desc": "Điểm đánh giá (Cao - Thấp)",
+    "rating_asc": "Điểm đánh giá (Thấp - Cao)",
+    "release_date_desc": "Ngày phát hành (Mới nhất)",
+    "release_date_asc": "Ngày phát hành (Cũ nhất)",
+    "title_az": "Tiêu đề (A-Z)",
+    "title_za": "Tiêu đề (Z-A)"
+  },
+  "comments": {
+    "title": "Bình luận",
+    "suggest_comment": "Thêm bình luận...",
+    "login_to_comment": "Đăng nhập để bình luận",
+    "post": "Đăng",
+    "no_comments": "Chưa có bình luận nào. Hãy là người đầu tiên chia sẻ suy nghĩ của bạn!"
+  },
+  "movies": {
+    "play_now": "Phát ngay",
+    "trailer": "Xem trailer",
+    "similar_list": "Phim tương tự",
+    "reviews": "Đánh giá",
+    "explore_title": "Khám phá phim",
+    "tv_explore_title": "Khám phá chương trình TV",
+    "error_load": "Đã có lỗi xảy ra khi tải dữ liệu.",
+    "loading_more": "Đang tải thêm phim...",
+    "scroll_for_more": "Cuộn thêm để xem",
+    "no_more": "Bạn đã xem hết danh sách",
+    "genres": "Thể loại",
+    "content": "Mô tả",
+    "movie": "Phim",
+    "no_trailer": "Hiện chưa có trailer cho phim này.",
+    "watchlist": {
+      "added": "Đã yêu thích",
+      "add": "Thêm vào yêu thích",
+      "subtitle": "Kho phim yêu thích của bạn",
+      "explore_now": "Khám phá phim ngay",
+      "end_of_list": "Bạn đã xem hết danh sách.",
+      "scroll_more": "Cuộn để xem thêm..."
+    },
+    "overview": "Tổng quan",
+    "actors": "Diễn viên",
+    "results_for": "Kết quả tìm kiếm cho: {{query}}"
+  },
+  "actions": {
+    "show_more": "Xem thêm",
+    "show_less": "Thu gọn"
+  }
+}

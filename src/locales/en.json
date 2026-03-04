@@ -1,0 +1,167 @@
+{
+  "welcome": "Welcome to AmeeCine",
+  "search_placeholder": "Search for movies...",
+  "edit": "Edit",
+  "delete": "Delete",
+  "save": "Save",
+  "cancel": "Cancel",
+  "no_data": "Data is empty",
+  "home": {
+    "title": "Home",
+    "hero": {
+      "title": "Welcome",
+      "subtitle": "Discover thousands of movies and shows",
+      "cta": "Explore Now"
+    },
+    "trending": {
+      "title": "Trending Now",
+      "loading": "Loading...",
+      "empty": "No movies available"
+    },
+    "trending_people": "Popular people",
+    "upcoming": "Upcomming Movie"
+  },
+  "watchlist": "Watchlist",
+  "language": "Language",
+  "navbar": {
+    "home": "Home",
+    "tvshows": "TV Shows",
+    "movies": "Movies",
+    "new": "New & Popular",
+    "mylist": "My List",
+    "search": "Search",
+    "login": "Login",
+    "signup": "Sign up",
+    "people": "Actors"
+  },
+  "dropdown": {
+    "signedin": "Signed in as",
+    "settings": "Settings",
+    "help": "Help & Feedback",
+    "logout": "Log out"
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome Back",
+      "subtitle": "Sign in to continue",
+      "password_tab": "Password",
+      "email_label": "Email",
+      "email_placeholder": "name@example.com",
+      "password_label": "Password",
+      "password_placeholder": "Enter your password",
+      "login_button": "Sign In",
+      "magic_link_button": "Send Magic Link",
+      "or": "OR",
+      "continue_with_google": "Continue with Google",
+      "magic_link_sent_title": "Link Sent",
+      "magic_link_sent_description": "Please check your email for the login link",
+      "no_account": "Don't have an account?",
+      "register_link": "Register now",
+      "require": "Require to login",
+      "require_description": "You need to login to add this movie to watch list",
+      "error_toast": "Login failed! Please try again."
+    },
+    "signup": {
+      "title": "Create Account",
+      "subtitle": "Start your journey today",
+      "name_label": "Display Name",
+      "name_placeholder": "Your name",
+      "email_label": "Email",
+      "email_placeholder": "name@example.com",
+      "password_label": "Password",
+      "password_placeholder": "Min 6 chars",
+      "confirm_password_label": "Confirm Password",
+      "confirm_password_placeholder": "Re-enter password",
+      "submit_button": "Sign Up",
+      "or": "OR",
+      "continue_with_google": "Sign up with Google",
+      "already_have_account": "Already have an account?",
+      "login_link": "Log in",
+      "success_title": "Sign up successful!",
+      "error_title": "Sign up error",
+      "check_email_title": "Check your email",
+      "check_email_desc": "We sent a verification link to",
+      "back_to_login": "Back to Login"
+    },
+    "validation": {
+      "name_required": "Display name is required",
+      "email_invalid": "Invalid email address",
+      "password_short": "Password must be at least 6 characters",
+      "password_mismatch": "Passwords do not match"
+    }
+  },
+  "profile": {
+    "title": "My Profile",
+    "update_success": "Profile updated successfully!",
+    "full_name": "Full Name",
+    "email": "Email (Read only)",
+    "save_changes": "Save Changes",
+    "logout": "Log Out",
+    "upload_avatar": "Change Avatar",
+    "last_sign_in_at": "Last login at",
+    "details": "Profile details"
+  },
+  "filter": {
+    "title": "Filters",
+    "sort_title": "Sort",
+    "sort_by": "Sort results by",
+    "genres": "Genres",
+    "date": "Air Date",
+    "from": "From",
+    "to": "To",
+    "apply": "Search",
+    "release_date": "Release Date",
+    "adult_content": "Adult content",
+    "show_adult": "Show sensitive content",
+    "user_score": "User Score"
+  },
+  "sort_options": {
+    "popularity_desc": "Most Popular (Default)",
+    "popularity_asc": "Least Popular",
+    "rating_desc": "Rating (High - Low)",
+    "rating_asc": "Rating (Low - High)",
+    "release_date_desc": "Release Date (Newest)",
+    "release_date_asc": "Release Date (Oldest)",
+    "title_az": "Title (A-Z)",
+    "title_za": "Title (Z-A)"
+  },
+  "comments": {
+    "title": "Comments",
+    "suggest_comment": "Add a comment...",
+    "login_to_comment": "Log in to add a comment",
+    "post": "Post",
+    "no_comments": "No comments yet. Be the first to share your thoughts!"
+  },
+  "movies": {
+    "play_now": "Play now",
+    "trailer": "Watch trailer",
+    "similar_list": "Similar Movies",
+    "reviews": "Reviews",
+    "explore_title": "Explore Movies",
+    "tv_explore_title": "Explore TV Shows",
+    "error_load": "An error occurred while loading data.",
+    "loading_more": "Loading more movies...",
+    "scroll_for_more": "Scroll for more",
+    "no_more": "You have reached the end of the list",
+    "genres": "Genres",
+    "content": "Description",
+    "movie": "movie",
+    "no_trailer": "No trailer available for this movie.",
+    "watchlist": {
+      "added": "Added",
+      "add": "Add to watch list",
+      "subtitle": "Your favorite movie collection",
+      "explore_now": "Explore movies now",
+      "end_of_list": "You have reached the end of the list.",
+      "scroll_more": "Scroll to see more..."
+    },
+    "overview": "Overview",
+    "actors": "Actors",
+    "search_results": "Kết quả tìm kiếm cho",
+    "results_for": "Search results for: {{query}}"
+  },
+  "actions": {
+    "show_more": "Show more",
+    "show_less": "Show less"
+  }
+}
